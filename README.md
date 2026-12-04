@@ -377,19 +377,19 @@ Performance results will be added here as the implementation progresses.
 
 ## Current Progress
 
-- [] Project setup and build configuration
-- [] Order and trade structures
-- [] Buy and sell order books
-- [] Price-time priority
-- [] Matching engine
-- [] Partial and complete executions
-- [] Order cancellation
-- [] Unit testing
-- [] Initial benchmarks
-- [] Memory optimization
-- [] CPU profiling
-- [] Tail-latency analysis
-- [] Advanced networking
+-  Project setup and build configuration
+-  Order and trade structures
+-  Buy and sell order books
+-  Price-time priority
+-  Matching engine
+-  Partial and complete executions
+-  Order cancellation
+-  Unit testing
+-  Initial benchmarks
+-  Memory optimization
+-  CPU profiling
+-  Tail-latency analysis
+-  Advanced networking
 
 ## Final Goal
 
