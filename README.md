@@ -1,6 +1,6 @@
 # Low Latency Matching Engine
 
-A C++20 implementation of a limit order book and matching engine, inspired by the core systems used in electronic trading platforms.
+A C++23 implementation of a limit order book and matching engine, inspired by the core systems used in electronic trading platforms.
 
 The goal of this project is to understand how buy and sell orders are maintained, how trades are executed, and how an order matching system can be made faster and more efficient.
 
