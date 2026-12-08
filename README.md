@@ -6,7 +6,7 @@ The goal of this project is to understand how buy and sell orders are maintained
 
 I'll start with a simple working implementation and gradually improve its performance by studying memory allocation, CPU caches, data structures, and Linux profiling tools.
 
-## What am I building
+## What am I building?
 
 In an electronic exchange, buyers and sellers submit orders for financial instruments.
 
